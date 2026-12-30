@@ -1,9 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  experimental: {
+    serverActions: { bodySizeLimit: "6mb" },
+    turbopackPluginRuntimeStrategy: "workerThreads",
+  },
+  // Keep authenticated screens request-scoped and discard forms on navigation.
+  cacheComponents: false,
   turbopack: {
     rules: {
       "*.css": {
