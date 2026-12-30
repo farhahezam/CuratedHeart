@@ -15,3 +15,14 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## curatedheart
+
+Read PROJECT_PLAN.md and DESIGN_SYSTEM.md before editing. Inspect the working tree and preserve existing changes. Work within the approved phase. Ask before moving to the next major phase, committing, pushing, deploying or deleting important files.
+
+- Build a private workspace for one authorised matchmaker. Respondents have no accounts. Use fictional, visibly labelled fixtures for previews and tests. Never commit real responses, credentials or message contents.
+- Keep strict TypeScript. Use App Router server components for reads, client components for interaction and server-side Zod validation for writes. Keep matching logic pure and independent of React and Supabase.
+- Verify identity and ownership at every private server entry point. Enforce Supabase RLS on every exposed table. Keep privileged credentials server-only. Keep personal data out of URLs, telemetry and errors.
+- Wait for the real form before defining answer fields, eligibility rules or scoring criteria. Enforce mutual requirements and withdrawals even on manual edits. Require both parties’ current consent before exposing contact details in introductions. Delivery stays manual.
+- Follow the supplied wordmark and design tokens. Check keyboard access, reduced motion, small screens and desktop layouts. Pair status colours with text.
+- At each phase boundary update the plan and relevant docs. Report files, decisions, actual tests, lint, type checks, build when applicable, outstanding issues and local verification steps. Clearly label unfinished features.
